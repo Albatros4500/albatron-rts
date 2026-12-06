@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Albatron RTS — Jeu de stratégie en temps réel</title>
+<meta name="description" content="Albatron RTS : jeu de stratégie en temps réel médiéval, gratuit, jouable dans le navigateur en solo contre des bots ou en multijoueur de 2 à 10 joueurs.">
+<link rel="icon" type="image/png" href="logo-120.png">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{color-scheme:dark;--bg:#06090a;--surf:#0d1a0d;--surf2:#12241a;--brd:#2a5a1a;--grn:#44cc22;--grn2:#88ee44;--gold:#d4a820;--txt:#c8d8a0;--txt2:#7a9a60;}
+html{background:var(--bg);}
+body{background:var(--bg);color:var(--txt);font-family:'Share Tech Mono',ui-monospace,Menlo,Consolas,monospace;font-size:15px;line-height:1.75;
+  padding:24px 18px calc(40px + env(safe-area-inset-bottom,0px));padding-top:calc(24px + env(safe-area-inset-top,0px));}
+.wrap{max-width:760px;margin:0 auto;}
+header{display:flex;align-items:center;padding-bottom:20px;border-bottom:1px solid var(--brd);margin-bottom:24px;}
+header img{width:84px;height:84px;flex-shrink:0;margin-right:18px;border:1px solid var(--brd);image-rendering:pixelated;}
+h1{font-family:'Press Start 2P',monospace;font-size:clamp(14px,3.6vw,24px);line-height:1.5;color:var(--grn);text-shadow:0 0 18px #44cc2255,3px 3px 0 #1a4a0a;letter-spacing:1px;}
+.sub{font-size:12px;color:var(--txt2);letter-spacing:2px;margin-top:6px;text-transform:uppercase;}
+h2{font-family:'Press Start 2P',monospace;font-size:11px;line-height:1.7;color:var(--gold);margin:30px 0 12px;letter-spacing:1px;}
+p,li{margin-bottom:10px;}
+ul{padding-left:22px;}
+a{color:var(--grn2);}
+a:hover{color:#fff;}
+b,strong{color:#e8f0a0;font-weight:normal;}
+.card{background:var(--surf);border:1px solid var(--brd);padding:14px 16px;margin:14px 0;}
+.btn{display:inline-block;background:var(--grn);color:#050a05;font-family:'Press Start 2P',monospace;font-size:12px;padding:14px 26px;text-decoration:none;letter-spacing:1px;margin:10px 0;}
+.btn:hover{background:var(--grn2);color:#050a05;}
+.date{font-size:12px;color:var(--txt2);}
+nav.foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--brd);font-size:13px;display:flex;flex-wrap:wrap;}
+nav.foot a{margin:0 22px 8px 0;}
+code{background:var(--surf2);padding:1px 6px;border:1px solid var(--brd);font-size:13px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <img src="logo-512.png" alt="Logo d’Albatron RTS : un château en pixel art">
+  <div><h1>ALBATRON RTS</h1><div class="sub">Stratégie en temps réel</div></div>
+</header>
+<main>
+<p><b>Albatron RTS</b> est un jeu de stratégie en temps réel médiéval, gratuit, qui se joue directement dans le navigateur, sur ordinateur, tablette ou téléphone. Bâtissez votre base, récoltez des ressources, entraînez votre armée et détruisez les bases adverses.</p>
+<p><a class="btn" href="index.html">▶ JOUER</a></p>
+
+<h2>LE JEU</h2>
+<ul>
+  <li><b>Économie</b> : récoltez or, bois et pierre avec vos villageois, construisez des mines et des fermes, et gérez votre population.</li>
+  <li><b>Bâtiments</b> : base, casernes, tours de défense, mines, fermes, entrepôts et laboratoire.</li>
+  <li><b>Armée</b> : villageois, soldats, archers et chevaliers.</li>
+  <li><b>Recherche</b> : un laboratoire produit de la science pour améliorer vos bâtiments et vos unités.</li>
+  <li><b>Cartes variées</b> : rivière, lacs, côte, archipel ou continent sec, générées à chaque partie.</li>
+</ul>
+
+<h2>MODES DE JEU</h2>
+<ul>
+  <li><b>Solo</b> : affrontez de 1 à 9 adversaires contrôlés par l’ordinateur, avec quatre niveaux de difficulté.</li>
+  <li><b>Multijoueur</b> : de 2 à 10 joueurs en connexion directe de joueur à joueur, avec un simple code ou un QR code à partager.</li>
+  <li><b>Parties sauvegardées</b> et <b>statistiques</b> pour suivre votre progression.</li>
+</ul>
+
+<h2>CONNEXION GOOGLE (FACULTATIVE)</h2>
+<div class="card">
+<p>Vous pouvez vous connecter avec votre compte Google pour retrouver vos statistiques et vos options sur tous vos appareils. Elles sont enregistrées dans un espace privé de votre Google Drive, réservé au jeu : Albatron RTS n’a accès à aucun autre de vos fichiers. Le détail est dans la <a href="confidentialite.html">politique de confidentialité</a>.</p>
+</div>
+
+<h2>GRATUIT, SANS PUBLICITÉ</h2>
+<p>Albatron RTS est gratuit, sans publicité et sans traceur d’analyse.</p>
+</main>
+<nav class="foot">
+  <a href="presentation.html">Présentation</a>
+  <a href="confidentialite.html">Politique de confidentialité</a>
+  <a href="conditions.html">Conditions d’utilisation</a>
+  <a href="index.html">▶ Jouer</a>
+</nav>
+</div>
+</body>
+</html>
