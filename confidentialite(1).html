@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Politique de confidentialité — Albatron RTS</title>
+<meta name="description" content="Politique de confidentialité d’Albatron RTS : quelles données sont enregistrées, la connexion Google facultative et comment tout supprimer.">
+<meta name="application-name" content="Albatron RTS">
+<meta property="og:site_name" content="Albatron RTS">
+<meta property="og:title" content="Politique de confidentialité — Albatron RTS">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="logo-120.png">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{color-scheme:dark;--bg:#06090a;--surf:#0d1a0d;--surf2:#12241a;--brd:#2a5a1a;--grn:#44cc22;--grn2:#88ee44;--gold:#d4a820;--txt:#c8d8a0;--txt2:#7a9a60;}
+html{background:var(--bg);}
+body{background:var(--bg);color:var(--txt);font-family:'Share Tech Mono',ui-monospace,Menlo,Consolas,monospace;font-size:15px;line-height:1.75;
+  padding:24px 18px calc(40px + env(safe-area-inset-bottom,0px));padding-top:calc(24px + env(safe-area-inset-top,0px));}
+.wrap{max-width:760px;margin:0 auto;}
+header{display:flex;align-items:center;padding-bottom:20px;border-bottom:1px solid var(--brd);margin-bottom:24px;}
+header img{width:84px;height:84px;flex-shrink:0;margin-right:18px;border:1px solid var(--brd);image-rendering:pixelated;}
+h1{text-transform:uppercase;font-family:'Press Start 2P',monospace;font-size:clamp(14px,3.6vw,24px);line-height:1.5;color:var(--grn);text-shadow:0 0 18px #44cc2255,3px 3px 0 #1a4a0a;letter-spacing:1px;}
+.sub{font-size:12px;color:var(--txt2);letter-spacing:2px;margin-top:6px;text-transform:uppercase;}
+h2{font-family:'Press Start 2P',monospace;font-size:11px;line-height:1.7;color:var(--gold);margin:30px 0 12px;letter-spacing:1px;}
+p,li{margin-bottom:10px;}
+ul{padding-left:22px;}
+a{color:var(--grn2);}
+a:hover{color:#fff;}
+b,strong{color:#e8f0a0;font-weight:normal;}
+.card{background:var(--surf);border:1px solid var(--brd);padding:14px 16px;margin:14px 0;}
+.btn{display:inline-block;background:var(--grn);color:#050a05;font-family:'Press Start 2P',monospace;font-size:12px;padding:14px 26px;text-decoration:none;letter-spacing:1px;margin:10px 0;}
+.btn:hover{background:var(--grn2);color:#050a05;}
+.date{font-size:12px;color:var(--txt2);}
+nav.foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--brd);font-size:13px;display:flex;flex-wrap:wrap;}
+nav.foot a{margin:0 22px 8px 0;}
+code{background:var(--surf2);padding:1px 6px;border:1px solid var(--brd);font-size:13px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <img src="logo-512.png" alt="Logo d’Albatron RTS : un château en pixel art">
+  <div><h1>Albatron RTS</h1><div class="sub">Politique de confidentialité</div></div>
+</header>
+<main>
+<p class="date">Dernière mise à jour : 20 novembre 2026</p>
+
+<h2>1. EN BREF</h2>
+<div class="card">
+<ul>
+  <li>Albatron RTS n’a <b>aucun serveur de comptes</b>. L’éditeur ne collecte, ne reçoit et ne stocke <b>aucune donnée personnelle</b> sur ses propres serveurs.</li>
+  <li>Vos données restent <b>sur votre appareil</b>, et dans <b>votre propre Google Drive</b> si vous choisissez de vous connecter.</li>
+  <li><b>Pas de publicité</b>, pas de traceur d’analyse, pas de vente de données.</li>
+</ul>
+</div>
+
+<h2>2. QUI EST L’ÉDITEUR ?</h2>
+<p>Albatron RTS est un jeu gratuit édité par un développeur indépendant (« l’éditeur »). Pour toute question sur cette politique : <a href="https://github.com/albatros4500/albatron-rts/issues">https://github.com/albatros4500/albatron-rts/issues</a>.</p>
+
+<h2>3. DONNÉES ENREGISTRÉES SUR VOTRE APPAREIL</h2>
+<p>Le jeu utilise le stockage local de votre navigateur pour enregistrer :</p>
+<ul>
+  <li>vos statistiques de jeu (temps de jeu, parties, victoires) ;</li>
+  <li>vos options (luminosité, volume, thème) ;</li>
+  <li>vos parties sauvegardées ;</li>
+  <li>si vous vous connectez avec Google : votre nom et votre adresse e-mail Google, uniquement pour afficher « Connecté en tant que… ».</li>
+</ul>
+<p>Ces données ne quittent pas votre appareil, sauf pour la synchronisation Google décrite ci-dessous. Vous pouvez les effacer à tout moment en supprimant les données du site dans les réglages de votre navigateur.</p>
+
+<h2>4. CONNEXION GOOGLE (FACULTATIVE)</h2>
+<p>La connexion avec Google n’est pas obligatoire. Si vous l’utilisez, le jeu demande :</p>
+<ul>
+  <li><b>votre identité de base</b> : nom et adresse e-mail (autorisations <code>openid</code>, <code>profile</code>, <code>email</code>), pour afficher le compte connecté ;</li>
+  <li><b>l’accès au dossier caché propre à l’application</b> dans votre Google Drive (autorisation <code>drive.appdata</code>), pour y enregistrer un unique fichier, <code>albatron-save.json</code>, contenant vos statistiques et vos options, et les retrouver sur un autre appareil.</li>
+</ul>
+<p>Cette autorisation ne donne <b>aucun accès à vos autres fichiers</b> Google Drive : le jeu ne peut ni les lire, ni les modifier, ni les supprimer.</p>
+<p>Les échanges se font directement entre votre navigateur et Google. L’éditeur n’en reçoit aucune copie. Le jeton d’accès fourni par Google (valable environ une heure) reste en mémoire du navigateur et n’est pas conservé à la fermeture du jeu.</p>
+<p>Les informations obtenues grâce aux API Google ne sont ni vendues, ni utilisées pour de la publicité, ni transmises à des tiers. Elles servent uniquement à faire fonctionner la connexion et la synchronisation décrites ci-dessus.</p>
+<p>L’utilisation et le transfert par Albatron RTS des informations reçues des API Google respectent la <a href="https://developers.google.com/terms/api-services-user-data-policy">politique de données utilisateur des services d’API Google</a>, y compris les exigences d’utilisation limitée (« Limited Use »).</p>
+
+<h2>5. MULTIJOUEUR</h2>
+<p>Les parties multijoueurs utilisent une connexion directe de joueur à joueur (WebRTC, via la bibliothèque PeerJS). Pour établir cette connexion :</p>
+<ul>
+  <li>un serveur de mise en relation PeerJS et des serveurs STUN publics (Google, Cloudflare, Metered) sont contactés ; ils voient votre adresse IP ;</li>
+  <li>les autres joueurs de votre partie peuvent également voir votre adresse IP, comme dans toute connexion directe ;</li>
+  <li>vous apparaissez sous un <b>nom aléatoire</b> (par exemple « RougeAigle »), jamais sous votre nom ou votre e-mail Google ;</li>
+  <li>les messages du tchat et les ordres de jeu passent directement d’un joueur à l’autre.</li>
+</ul>
+<p>Si un relais réseau local est utilisé pour lister les salons, il reçoit le code du salon, le nom aléatoire de l’hôte et le nombre de joueurs.</p>
+
+<h2>6. SERVICES TIERS CONTACTÉS PAR LA PAGE</h2>
+<p>Pour s’afficher, le jeu charge des polices depuis Google Fonts et la bibliothèque PeerJS depuis un réseau de diffusion de contenu (unpkg ou cdnjs). Ces services reçoivent votre adresse IP lors du chargement, selon leurs propres politiques. Le jeu est hébergé sur GitHub Pages, qui peut enregistrer des journaux techniques standards, selon la politique de GitHub.</p>
+<p>Le jeu n’utilise ni publicité, ni outil d’analyse d’audience, ni cookie de suivi.</p>
+
+<h2>7. SUPPRIMER VOS DONNÉES</h2>
+<ul>
+  <li><b>Sur l’appareil</b> : supprimez les données du site dans les réglages de votre navigateur.</li>
+  <li><b>Dans le jeu</b> : menu « Compte Google » puis « Déconnecter ». Le lien avec votre compte est effacé de l’appareil et l’autorisation de la session est révoquée.</li>
+  <li><b>Dans Google Drive</b> : Paramètres, puis « Gérer les applications », choisissez Albatron RTS, puis « Options » et « Supprimer les données d’application masquées ». Cela supprime le fichier de sauvegarde.</li>
+  <li><b>Retirer l’accès</b> : <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+</ul>
+<p>L’éditeur ne détenant aucune donnée vous concernant, il n’a rien à effacer de son côté. Pour exercer vos droits ou poser une question, utilisez le contact indiqué plus haut.</p>
+
+<h2>8. ENFANTS</h2>
+<p>Le jeu ne collecte aucune donnée auprès des enfants. La connexion Google est soumise aux conditions d’âge de Google.</p>
+
+<h2>9. MODIFICATIONS</h2>
+<p>Cette politique peut évoluer avec le jeu. La date de dernière mise à jour figure en haut de cette page.</p>
+</main>
+<nav class="foot">
+  <a href="presentation.html">Présentation</a>
+  <a href="confidentialite.html">Politique de confidentialité</a>
+  <a href="conditions.html">Conditions d’utilisation</a>
+  <a href="index.html">▶ Jouer</a>
+</nav>
+</div>
+</body>
+</html>
